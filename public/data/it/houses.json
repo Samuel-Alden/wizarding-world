@@ -1,0 +1,46 @@
+[
+  {
+    "house": "Grifondoro",
+    "emoji": "🦁",
+    "founder": "Godric Grifondoro",
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "animal": "Leone",
+    "index": 0
+  },
+  {
+    "house": "Tassorosso",
+    "emoji": "🦡",
+    "founder": "Tosca Tassorosso",
+    "colors": [
+      "yellow",
+      "black"
+    ],
+    "animal": "Tasso",
+    "index": 1
+  },
+  {
+    "house": "Corvonero",
+    "emoji": "🦅",
+    "founder": "Priscilla Corvonero",
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "animal": "Corvo",
+    "index": 2
+  },
+  {
+    "house": "Serpeverde",
+    "emoji": "🐍",
+    "founder": "Salazar Serpeverde",
+    "colors": [
+      "green",
+      "silver"
+    ],
+    "animal": "Serpente",
+    "index": 3
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "spell": "Accio",
+    "use": "Incanto di evocazione",
+    "index": 0
+  },
+  {
+    "spell": "Glisseo",
+    "use": "Trasforma una scala in uno scivolo",
+    "index": 1
+  },
+  {
+    "spell": "Impervius",
+    "use": "Protegge l'incantatore da varie sostanze, inclusa l'acqua e il fuoco",
+    "index": 2
+  },
+  {
+    "spell": "Wingardium Leviosa/Locomotor",
+    "use": "Levita gli oggetti",
+    "index": 3
+  },
+  {
+    "spell": "Scourgify",
+    "use": "Pulisce le cose",
+    "index": 4
+  },
+  {
+    "spell": "Portus",
+    "use": "Crea una Portkey",
+    "index": 5
+  },
+  {
+    "spell": "Orchideous",
+    "use": "Fa crescere fiori dalla punta della bacchetta",
+    "index": 6
+  },
+  {
+    "spell": "Lumos",
+    "use": "Fa emettere luce dalla bacchetta",
+    "index": 7
+  },
+  {
+    "spell": "Reparo",
+    "use": "Ripara oggetti rotti",
+    "index": 8
+  },
+  {
+    "spell": "Reducio",
+    "use": "Riduce le dimensioni degli oggetti",
+    "index": 9
+  },
+  {
+    "spell": "Pack",
+    "use": "Imballa bauli e bagagli",
+    "index": 10
+  },
+  {
+    "spell": "Riddikulus",
+    "use": "Trasforma i Boggart in una forma umoristica",
+    "index": 11
+  },
+  {
+    "spell": "Protego",
+    "use": "Protegge l'incantatore dalle maledizioni",
+    "index": 12
+  },
+  {
+    "spell": "Muffliato",
+    "use": "Impedisce agli altri nelle vicinanze di sentire conversazioni",
+    "index": 13
+  },
+  {
+    "spell": "Silencio/Langlock",
+    "use": "Ferma qualcuno dal parlare (incollando la lingua al palato)",
+    "index": 14
+  },
+  {
+    "spell": "Expelliarmus",
+    "use": "Incanto di disarmo",
+    "index": 15
+  },
+  {
+    "spell": "Oblivate",
+    "use": "Cancella i ricordi",
+    "index": 16
+  },
+  {
+    "spell": "Episkey",
+    "use": "Cura ferite lievi",
+    "index": 17
+  },
+  {
+    "spell": "Tergeo",
+    "use": "Pulisce superfici",
+    "index": 18
+  },
+  {
+    "spell": "Relashio",
+    "use": "Costringe il bersaglio a lasciare ciò che sta tenendo",
+    "index": 19
+  },
+  {
+    "spell": "Confundo",
+    "use": "Causa confusione e rende gli altri facilmente suscettibili all'influenza",
+    "index": 20
+  },
+  {
+    "spell": "Expecto Patronum",
+    "use": "Incanto del Patronus",
+    "index": 21
+  },
+  {
+    "spell": "Ferula",
+    "use": "Evoca bende",
+    "index": 22
+  },
+  {
+    "spell": "Evanesco",
+    "use": "Incantesimo di scomparsa",
+    "index": 23
+  },
+  {
+    "spell": "Alohomora",
+    "use": "Apre serrature",
+    "index": 24
+  },
+  {
+    "spell": "Nox",
+    "use": "Spegne lumos",
+    "index": 25
+  },
+  {
+    "spell": "Quietus",
+    "use": "Calma la voce amplificata magicamente",
+    "index": 26
+  },
+  {
+    "spell": "Incendio",
+    "use": "Crea fuoco",
+    "index": 27
+  },
+  {
+    "spell": "Homenum Revelio",
+    "use": "Rivela persone nelle vicinanze",
+    "index": 28
+  },
+  {
+    "spell": "Prior Incantato",
+    "use": "Rivela l'ultimo incantesimo lanciato",
+    "index": 29
+  },
+  {
+    "spell": "Finite Incantatem",
+    "use": "Annulla gli effetti di molti incantesimi",
+    "index": 30
+  },
+  {
+    "spell": "Erecto",
+    "use": "Eretto tende o altre strutture",
+    "index": 31
+  },
+  {
+    "spell": "Diffindo",
+    "use": "Taglia o strappa materiale",
+    "index": 32
+  },
+  {
+    "spell": "Stupefy",
+    "use": "Stordisce il bersaglio",
+    "index": 33
+  },
+  {
+    "spell": "Repelo Muggletum",
+    "use": "Respinge i Babbani",
+    "index": 34
+  },
+  {
+    "spell": "Avada Kedavra",
+    "use": "La Maledizione dell'Uccisione",
+    "index": 35
+  },
+  {
+    "spell": "Aguamenti",
+    "use": "Sparge acqua dalla bacchetta",
+    "index": 36
+  },
+  {
+    "spell": "Geminio",
+    "use": "Crea una duplicata temporanea e senza valore di qualsiasi oggetto",
+    "index": 37
+  },
+  {
+    "spell": "Locomotor Mortis",
+    "use": "Maleficio di immobilizzazione delle gambe",
+    "index": 38
+  },
+  {
+    "spell": "Anapneo",
+    "use": "Libera le vie respiratorie di qualcuno",
+    "index": 39
+  },
+  {
+    "spell": "Reducto",
+    "use": "Fa esplodere oggetti",
+    "index": 40
+  },
+  {
+    "spell": "Obscuro",
+    "use": "Benda il bersaglio",
+    "index": 41
+  },
+  {
+    "spell": "Impedimenta",
+    "use": "Congela qualcuno che si avanza verso di te",
+    "index": 42
+  },
+  {
+    "spell": "Cave Inimicum/Protego Totalum",
+    "use": "Rafforza le difese di un'area",
+    "index": 43
+  },
+  {
+    "spell": "Meteolojinx Recanto",
+    "use": "Termina gli effetti degli incantesimi del tempo",
+    "index": 44
+  },
+  {
+    "spell": "Specialis Revelio",
+    "use": "Rivela le proprietà magiche nascoste in un oggetto",
+    "index": 45
+  },
+  {
+    "spell": "Descendo",
+    "use": "Muove gli oggetti verso il basso",
+    "index": 46
+  },
+  {
+    "spell": "Defodio",
+    "use": "Intaglia attraverso pietra e acciaio",
+    "index": 47
+  },
+  {
+    "spell": "Aparecium",
+    "use": "Fa apparire l'inchiostro invisibile",
+    "index": 48
+  },
+  {
+    "spell": "Piertotum Locomotor",
+    "use": "Anima statue",
+    "index": 49
+  },
+  {
+    "spell": "Imperio",
+    "use": "Fa obbedire il bersaglio a ogni comando",
+    "index": 50
+  },
+  {
+    "spell": "Fidelius Charm",
+    "use": "Vincola un segreto all'anima di un Custode del Segreto",
+    "index": 51
+  },
+  {
+    "spell": "Avis/Oppugno",
+    "use": "Sparge uno sciame di uccelli dalla bacchetta",
+    "index": 52
+  },
+  {
+    "spell": "Expulso",
+    "use": "Fa esplodere oggetti",
+    "index": 53
+  },
+  {
+    "spell": "Legilimens",
+    "use": "Rivela ricordi e pensieri del bersaglio",
+    "index": 54
+  },
+  {
+    "spell": "Duro",
+    "use": "Indurisce gli oggetti",
+    "index": 55
+  },
+  {
+    "spell": "Sonorus",
+    "use": "Amplifica la voce di qualcuno",
+    "index": 56
+  },
+  {
+    "spell": "Deprimo",
+    "use": "Crea una grande pressione verso il basso",
+    "index": 57
+  },
+  {
+    "spell": "Levicorpus",
+    "use": "Levita il bersaglio per la caviglia",
+    "index": 58
+  },
+  {
+    "spell": "Liberacorpus",
+    "use": "Abbassa il bersaglio di Levicorpus",
+    "index": 59
+  },
+  {
+    "spell": "Mobilicorpus",
+    "use": "Muove i corpi",
+    "index": 60
+  },
+  {
+    "spell": "Confringo",
+    "use": "Fa esplodere oggetti in fiamme",
+    "index": 61
+  },
+  {
+    "spell": "Densaugeo",
+    "use": "Fa crescere rapidamente i denti",
+    "index": 62
+  },
+  {
+    "spell": "Incarcarous",
+    "use": "Lega qualcuno con corde",
+    "index": 63
+  },
+  {
+    "spell": "Deletrius",
+    "use": "Annulla gli effetti di Prior Incantato",
+    "index": 64
+  },
+  {
+    "spell": "Rictusempra",
+    "use": "Incanto solletico",
+    "index": 65
+  },
+  {
+    "spell": "Petrificus Totalus",
+    "use": "Rende il bersaglio completamente immobile",
+    "index": 66
+  },
+  {
+    "spell": "Fiendfyre Curse",
+    "use": "Crea fuoco maledetto",
+    "index": 67
+  },
+  {
+    "spell": "Tarantallegra",
+    "use": "Costringe il bersaglio a ballare",
+    "index": 68
+  },
+  {
+    "spell": "Morsmordre",
+    "use": "Evoca il Marchio Nero",
+    "index": 69
+  },
+  {
+    "spell": "Sectumsempra",
+    "use": "Causa ferite gravi",
+    "index": 70
+  },
+  {
+    "spell": "Crucio",
+    "use": "Causa un dolore immenso",
+    "index": 71
+  }
+]

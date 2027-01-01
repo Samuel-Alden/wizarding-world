@@ -1,0 +1,46 @@
+[
+  {
+    "house": "Grifinória",
+    "emoji": "🦁",
+    "founder": "Godric Grifinória",
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "animal": "Leão",
+    "index": 0
+  },
+  {
+    "house": "Lufa-lufa",
+    "emoji": "🦡",
+    "founder": "Helga Lufa-Lufa",
+    "colors": [
+      "yellow",
+      "black"
+    ],
+    "animal": "Texugo",
+    "index": 1
+  },
+  {
+    "house": "Corvinal",
+    "emoji": "🦅",
+    "founder": "Rowena Corvinal",
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "animal": "Raven",
+    "index": 2
+  },
+  {
+    "house": "Sonserina",
+    "emoji": "🐍",
+    "founder": "Salazar Sonserina",
+    "colors": [
+      "green",
+      "silver"
+    ],
+    "animal": "Cobra",
+    "index": 3
+  }
+]

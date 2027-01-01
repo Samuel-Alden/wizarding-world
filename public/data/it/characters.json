@@ -1,0 +1,294 @@
+[
+  {
+    "fullName": "Harry James Potter",
+    "nickname": "Harry",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Daniel Radcliffe",
+    "children": [
+      "James Sirius Potter",
+      "Albus Severus Potter",
+      "Lily Luna Potter"
+    ],
+    "image": "images/characters/harry_potter.png",
+    "birthdate": "Jul 31, 1980",
+    "index": 0
+  },
+  {
+    "fullName": "Hermione Jean Granger",
+    "nickname": "Hermione",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Emma Watson",
+    "children": [
+      "Rose Granger-Weasley",
+      "Hugo Granger-Weasley"
+    ],
+    "image": "images/characters/hermione_granger.png",
+    "birthdate": "Sep 19, 1979",
+    "index": 1
+  },
+  {
+    "fullName": "Ron Weasley",
+    "nickname": "Ron",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Rupert Grint",
+    "children": [
+      "Rose Granger-Weasley",
+      "Hugo Granger-Weasley"
+    ],
+    "image": "images/characters/ron_weasley.png",
+    "birthdate": "Mar 1, 1980",
+    "index": 2
+  },
+  {
+    "fullName": "Fred Weasley",
+    "nickname": "Fred",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "James Phelps",
+    "children": [],
+    "image": "images/characters/fred_weasley.png",
+    "birthdate": "Apr 1, 1978",
+    "index": 3
+  },
+  {
+    "fullName": "George Weasley",
+    "nickname": "George",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Oliver Phelps",
+    "children": [],
+    "image": "images/characters/george_weasley.png",
+    "birthdate": "Apr 1, 1978",
+    "index": 4
+  },
+  {
+    "fullName": "Bill Weasley",
+    "nickname": "Bill",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Domhnall Gleeson",
+    "children": [],
+    "image": "images/characters/bill_weasley.png",
+    "birthdate": "Nov 29, 1970",
+    "index": 5
+  },
+  {
+    "fullName": "Percy Weasley",
+    "nickname": "Percy",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Chris Rankin",
+    "children": [],
+    "image": "images/characters/percy_weasley.png",
+    "birthdate": "Aug 22, 1976",
+    "index": 6
+  },
+  {
+    "fullName": "Charlie Weasley",
+    "nickname": "Charlie",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "",
+    "children": [],
+    "image": "images/characters/charlie_weasley.png",
+    "birthdate": "Dec 12, 1972",
+    "index": 7
+  },
+  {
+    "fullName": "Ginny Weasley",
+    "nickname": "Ginny",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Bonnie Right",
+    "children": [
+      "James Sirius Potter",
+      "Albus Severus Potter",
+      "Lily Luna Potter"
+    ],
+    "image": "images/characters/ginny_weasley.png",
+    "birthdate": "Aug 11, 1981",
+    "index": 8
+  },
+  {
+    "fullName": "Molly Weasley",
+    "nickname": "Molly",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Julie Walters",
+    "children": [
+      "Ron Weasley",
+      "Fred Weasley",
+      "George Weasley",
+      "Bill Weasley",
+      "Percy Weasley",
+      "Charlie Weasley",
+      "Ginny Weasley"
+    ],
+    "image": "images/characters/molly_weasley.png",
+    "birthdate": "Oct 30, 1949",
+    "index": 9
+  },
+  {
+    "fullName": "Arthur Weasley",
+    "nickname": "Arthur",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Mark Williams",
+    "children": [
+      "Ron Weasley",
+      "Fred Weasley",
+      "George Weasley",
+      "Bill Weasley",
+      "Percy Weasley",
+      "Charlie Weasley",
+      "Ginny Weasley"
+    ],
+    "image": "images/characters/arthur_weasley.png",
+    "birthdate": "Feb 6, 1950",
+    "index": 10
+  },
+  {
+    "fullName": "Neville Paciock",
+    "nickname": "Neville",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Matthew Lewis",
+    "children": [],
+    "image": "images/characters/neville_longbottom.png",
+    "birthdate": "Jul 30, 1980",
+    "index": 11
+  },
+  {
+    "fullName": "Luna Lovegood",
+    "nickname": "Luna",
+    "hogwartsHouse": "Corvonero",
+    "interpretedBy": "Evanna Lynch",
+    "children": [],
+    "image": "images/characters/luna_lovegood.png",
+    "birthdate": "Feb 13, 1981",
+    "index": 12
+  },
+  {
+    "fullName": "Draco Malfoy",
+    "nickname": "Draco",
+    "hogwartsHouse": "Serpeverde",
+    "interpretedBy": "Tom Felton",
+    "children": [
+      "Scorpius Malfoy"
+    ],
+    "image": "images/characters/draco_malfoy.png",
+    "birthdate": "Jun 5, 1980",
+    "index": 13
+  },
+  {
+    "fullName": "Albus Percival Wulfric Brian Silente",
+    "nickname": "Albus",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Richard Harris",
+    "children": [],
+    "image": "images/characters/albus_dumbledore.png",
+    "birthdate": "Aug 29, 1881",
+    "index": 14
+  },
+  {
+    "fullName": "Minerva McGranitt",
+    "nickname": "Minerva",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Maggie Smith",
+    "children": [],
+    "image": "images/characters/minerva_mcgonagall.png",
+    "birthdate": "Oct 4, 1935",
+    "index": 15
+  },
+  {
+    "fullName": "Remus Lupin",
+    "nickname": "Lupin",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "David Thewils",
+    "children": [
+      "Ted Lupin"
+    ],
+    "image": "images/characters/remus_lupin.png",
+    "birthdate": "Mar 10, 1960",
+    "index": 16
+  },
+  {
+    "fullName": "Rubeus Hagrid",
+    "nickname": "Hagrid",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Robbie Coltrane",
+    "children": [],
+    "image": "images/characters/rubeus_hagrid.png",
+    "birthdate": "Dec 6, 1928",
+    "index": 17
+  },
+  {
+    "fullName": "Sirius Black",
+    "nickname": "Sirius",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Gary Oldman",
+    "children": [],
+    "image": "images/characters/sirius_black.png",
+    "birthdate": "Nov 3, 1959",
+    "index": 18
+  },
+  {
+    "fullName": "Severus Piton",
+    "nickname": "Severus",
+    "hogwartsHouse": "Serpeverde",
+    "interpretedBy": "Alan Rickman",
+    "children": [],
+    "image": "images/characters/severus_snape.png",
+    "birthdate": "Jan 9, 1960",
+    "index": 19
+  },
+  {
+    "fullName": "Bellatrix Lestrange",
+    "nickname": "Bella",
+    "hogwartsHouse": "Serpeverde",
+    "interpretedBy": "Helena Bonham Carter",
+    "children": [
+      "Delphi"
+    ],
+    "image": "images/characters/bellatrix_lestrange.png",
+    "birthdate": "Dec 13, 1951",
+    "index": 20
+  },
+  {
+    "fullName": "Lord Voldemort",
+    "nickname": "Voldemort",
+    "hogwartsHouse": "Serpeverde",
+    "interpretedBy": "Ralph Fiennes",
+    "children": [
+      "Delphi"
+    ],
+    "image": "images/characters/lord_voldemort.png",
+    "birthdate": "Dec 31, 1926",
+    "index": 21
+  },
+  {
+    "fullName": "Cedric Diggory",
+    "nickname": "Cedric",
+    "hogwartsHouse": "Tassorosso",
+    "interpretedBy": "Robert Pattinson",
+    "children": [],
+    "image": "images/characters/cedric_diggory.png",
+    "birthdate": "Sep 29, 1977",
+    "index": 22
+  },
+  {
+    "fullName": "Ninfadora Tonks",
+    "nickname": "Tonks",
+    "hogwartsHouse": "Tassorosso",
+    "interpretedBy": "Natalia Tena",
+    "children": [
+      "Ted Lupin"
+    ],
+    "image": "images/characters/nymphadora_tonks.png",
+    "birthdate": "Dec 25, 1972",
+    "index": 23
+  },
+  {
+    "fullName": "James Potter",
+    "nickname": "James",
+    "hogwartsHouse": "Grifondoro",
+    "interpretedBy": "Adrian Rawlins",
+    "children": [
+      "Harry Potter"
+    ],
+    "image": "images/characters/james_potter.png",
+    "birthdate": "Mar 27, 1960",
+    "index": 24
+  }
+]
